@@ -61,7 +61,7 @@ describe("Frontend flows", () => {
     await user.click(screen.getByRole("button", { name: "Sign in" }));
     expect(await screen.findByRole("alert")).toBeTruthy();
     expect(screen.getByText("Invalid email or password")).toBeTruthy();
-    expect(sessionStorage.getItem("harwinn-session")).toBeNull();
+    expect(sessionStorage.getItem("Veyron-session")).toBeNull();
   });
   it("logs in, loads overview and revokes session on logout", async () => {
     window.history.replaceState({}, "", "/admin/login");
@@ -92,14 +92,14 @@ describe("Frontend flows", () => {
     expect(
       await screen.findByText("Ready for your first response"),
     ).toBeTruthy();
-    expect(sessionStorage.getItem("harwinn-session")).toContain("token");
+    expect(sessionStorage.getItem("Veyron-session")).toContain("token");
     await user.click(screen.getByRole("button", { name: "Sign out" }));
     expect(await screen.findByRole("button", { name: "Sign in" })).toBeTruthy();
-    expect(sessionStorage.getItem("harwinn-session")).toBeNull();
+    expect(sessionStorage.getItem("Veyron-session")).toBeNull();
   });
   it("clears expired server sessions", async () => {
     sessionStorage.setItem(
-      "harwinn-session",
+      "Veyron-session",
       JSON.stringify({
         token: "a".repeat(43),
         expiresAt: new Date(Date.now() + 60000).toISOString(),
@@ -117,7 +117,7 @@ describe("Frontend flows", () => {
     );
     render(<Router />);
     expect(await screen.findByRole("button", { name: "Sign in" })).toBeTruthy();
-    expect(sessionStorage.getItem("harwinn-session")).toBeNull();
+    expect(sessionStorage.getItem("Veyron-session")).toBeNull();
   });
   it("loads overview counts from backend totals", async () => {
     const api = vi.fn(async (path) => ({

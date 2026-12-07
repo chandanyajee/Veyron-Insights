@@ -52,7 +52,7 @@ export default function Router() {
       <section className="hi-panel">
         <h1>Page not found</h1>
         <p>The requested page does not exist.</p>
-        <a href="/">Return to HARWINN INSIGHTS</a>
+        <a href="/">Return to Veyron INSIGHTS</a>
       </section>
     </div>
   );

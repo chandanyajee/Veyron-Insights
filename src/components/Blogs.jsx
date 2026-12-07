@@ -43,7 +43,7 @@ function Blogs() {
               Insights & Ideas
             </p>
 
-            <h2 className="mt-4 text-4xl font-black tracking-tight text-[#8f0808] sm:text-5xl">
+            <h2 className="mt-4 text-4xl font-black tracking-tight text-[#0F8FE3] sm:text-5xl">
               Latest Research Insights.
             </h2>
 
@@ -53,7 +53,7 @@ function Blogs() {
             </p>
           </div>
 
-          <button className="w-fit rounded-full border border-[#8f0808]/20 px-6 py-3 text-sm font-bold text-[#8f0808] transition hover:bg-[#8f0808] hover:text-white">
+          <button className="w-fit rounded-full border border-[#0F8FE3]/20 px-6 py-3 text-sm font-bold text-[#0F8FE3] transition hover:bg-[#0F8FE3] hover:text-white">
             Explore All Blogs →
           </button>
         </div>
@@ -73,7 +73,7 @@ function Blogs() {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
 
-                <span className="absolute bottom-4 left-4 rounded-full bg-white px-3 py-1.5 text-[10px] font-bold tracking-wider text-[#8f0808]">
+                <span className="absolute bottom-4 left-4 rounded-full bg-white px-3 py-1.5 text-[10px] font-bold tracking-wider text-[#0F8FE3]">
                   {blog.category}
                 </span>
               </div>
@@ -83,7 +83,7 @@ function Blogs() {
                   {blog.date}
                 </p>
 
-                <h3 className="mt-4 text-xl font-bold leading-7 text-[#8f0808] transition group-hover:text-[#a87920]">
+                <h3 className="mt-4 text-xl font-bold leading-7 text-[#0F8FE3] transition group-hover:text-[#a87920]">
                   {blog.title}
                 </h3>
 
@@ -91,7 +91,7 @@ function Blogs() {
                   {blog.text}
                 </p>
 
-                <button className="mt-6 text-sm font-bold text-[#8f0808]">
+                <button className="mt-6 text-sm font-bold text-[#0F8FE3]">
                   Read Article →
                 </button>
               </div>

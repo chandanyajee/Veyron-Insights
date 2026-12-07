@@ -8,12 +8,12 @@ import {
   recordQuery,
   trackingPath,
 } from "../src/lib/api.js";
-it.skipIf(!process.env.HARWINN_BACKEND_PATH)(
+it.skipIf(!process.env.Veyron_BACKEND_PATH)(
   "frontend client integrates with actual Express backend using isolated in-memory fixtures",
   async () => {
     const { fakeDb, appFor, adminToken } = await import(
       /* @vite-ignore */ pathToFileURL(
-        join(process.env.HARWINN_BACKEND_PATH, "test/helpers.js"),
+        join(process.env.Veyron_BACKEND_PATH, "test/helpers.js"),
       ).href
     );
     const db = fakeDb();

@@ -4,8 +4,8 @@ import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 import { request } from '../src/lib/api.js';
 
-it.skipIf(!process.env.HARWINN_BACKEND_PATH)('company launch and multiple attempts integrate through the real frontend API client and Express routes',async()=>{
-  const {fakeDb,appFor,adminToken}=await import(/* @vite-ignore */ pathToFileURL(join(process.env.HARWINN_BACKEND_PATH,'test/helpers.js')).href);
+it.skipIf(!process.env.Veyron_BACKEND_PATH)('company launch and multiple attempts integrate through the real frontend API client and Express routes',async()=>{
+  const {fakeDb,appFor,adminToken}=await import(/* @vite-ignore */ pathToFileURL(join(process.env.Veyron_BACKEND_PATH,'test/helpers.js')).href);
   const db=fakeDb(),token=await adminToken(db),server=appFor(db).listen(0,'127.0.0.1');
   await new Promise(resolve=>server.once('listening',resolve));
   const fetch=globalThis.fetch;

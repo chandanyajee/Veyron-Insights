@@ -114,7 +114,7 @@ describe("API contract", () => {
     expect(() => trackingPath("A", "complete")).toThrow("Unknown outcome");
   });
   it("drops malformed/expired sessions and retains valid sessions only for this tab", () => {
-    sessionStorage.setItem("harwinn-session", "bad");
+    sessionStorage.setItem("Veyron-session", "bad");
     expect(readSession()).toBeNull();
     saveSession({ token: "old", expiresAt: "2000-01-01" });
     expect(readSession()).toBeNull();

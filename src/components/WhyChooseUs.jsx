@@ -29,7 +29,7 @@ function WhyChooseUs() {
         <div className="grid gap-14 lg:grid-cols-[0.75fr_1.25fr]">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">
-              Why Harwinn
+              Why Veyron
             </p>
 
             <h2 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">

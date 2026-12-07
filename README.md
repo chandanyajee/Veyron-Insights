@@ -1,4 +1,4 @@
-﻿# HARWINN INSIGHTS frontend
+﻿# Veyron INSIGHTS frontend
 
 The existing public website at `/` remains in `src/App.jsx` and its original components. The separate admin workspace integrates with the existing Express backend at `http://localhost:3000`.
 
@@ -49,11 +49,11 @@ The component tests use jsdom and test public-site preservation, login/logout, s
 The optional contract test imports the actual backend Express app and its fake repository. It creates only isolated in-memory fixtures, without modifying backend files or the running database:
 
 ```powershell
-$env:HARWINN_BACKEND_PATH = 'D:\Projects\HARWINN'
+$env:Veyron_BACKEND_PATH = 'D:\Projects\Veyron'
 npm.cmd test
 ```
 
-Without that variable, the single backend-contract test skips. The backend's own available tests can be run with `npm.cmd --prefix D:\Projects\HARWINN test`. Its PostgreSQL test independently requires TEST_DATABASE_URL; the frontend test does not supply database credentials.
+Without that variable, the single backend-contract test skips. The backend's own available tests can be run with `npm.cmd --prefix D:\Projects\Veyron test`. Its PostgreSQL test independently requires TEST_DATABASE_URL; the frontend test does not supply database credentials.
 
 With the production preview and backend already running, `node test/smoke.mjs` checks live routes, assets, authentication protection and callback validation without writing records. FRONTEND_URL and BACKEND_URL may override its local defaults. Run it after the build finishes, since rebuilding replaces dist.
 

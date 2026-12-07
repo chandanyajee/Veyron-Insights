@@ -2,7 +2,7 @@
 server {
     listen 80;
     server_name example.com;
-    root /srv/harwinn-insights/dist;
+    root /srv/Veyron-insights/dist;
     index index.html;
 
     location /api/ {

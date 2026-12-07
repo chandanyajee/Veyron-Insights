@@ -16,7 +16,7 @@ it('login database failure displays the support reference, saves no session and 
   const alert = await screen.findByRole('alert');
   expect(alert.textContent).toContain('Database operation failed');
   expect(alert.textContent).toContain('Support reference: ' + reference);
-  expect(sessionStorage.getItem('harwinn-session')).toBeNull();
+  expect(sessionStorage.getItem('Veyron-session')).toBeNull();
   expect(window.location.pathname).toBe('/admin/login');
   expect(fetch).toHaveBeenCalledTimes(1);
   expect(fetch.mock.calls[0][0]).toBe('/api/auth/login');

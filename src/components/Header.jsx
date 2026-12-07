@@ -1,8 +1,8 @@
 import { useState } from "react";
-import logo from "../assets/harwinn-logo-fav.jpeg";
+import logo from "../assets/Veyron-logo-fav.jpeg";
 
 const navItems = [
-  { name: "Home", href: "#home" },
+  { name: "Home", href: "/" },
   { name: "About Us", href: "#about" },
   { name: "Services", href: "#services" },
   { name: "Global Coverage", href: "#industries" },
@@ -13,13 +13,13 @@ function Header() {
 
   
   return (
-    <header className="fixed left-0 top-0 z-50 w-full border-b border-[#8f0808]/10 bg-white/95 shadow-sm backdrop-blur-xl">
+    <header className="fixed left-0 top-0 z-50 w-full border-b border-[#0F8FE3]/10 bg-white/95 shadow-sm backdrop-blur-xl">
       <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
 
-        <a href="#home">
+        <a href="/">
           <img
             src={logo}
-            alt="HARWINN INSIGHTS"
+            alt="Veyron INSIGHTS"
             className="h-16 w-auto object-contain"
           />
         </a>
@@ -29,7 +29,7 @@ function Header() {
             <a
               key={item.name}
               href={item.href}
-              className="text-sm font-semibold text-slate-700 transition hover:text-[#8f0808]"
+              className="text-sm font-semibold text-slate-700 transition hover:text-[#0F8FE3]"
             >
               {item.name}
             </a>
@@ -37,7 +37,7 @@ function Header() {
 
           <a
             href="#contact"
-            className="rounded-full bg-[#8f0808] px-6 py-3 text-sm font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#700606]"
+            className="rounded-full bg-[#0F8FE3] px-6 py-3 text-sm font-bold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-[#700606]"
           >
             Contact Us
           </a>
@@ -59,7 +59,7 @@ function Header() {
                 key={item.name}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-[#fff5f5] hover:text-[#8f0808]"
+                className="rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-[#fff5f5] hover:text-[#0F8FE3]"
               >
                 {item.name}
               </a>
@@ -68,7 +68,7 @@ function Header() {
             <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
-              className="mt-2 rounded-xl bg-[#8f0808] px-4 py-3 text-center text-sm font-bold text-white"
+              className="mt-2 rounded-xl bg-[#0F8FE3] px-4 py-3 text-center text-sm font-bold text-white"
             >
               Contact Us
             </a>

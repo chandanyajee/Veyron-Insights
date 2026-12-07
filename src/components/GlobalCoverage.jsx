@@ -104,21 +104,21 @@ function GlobalCoverage() {
               </p>
             </div>
 
-            <h2 className="text-5xl font-black leading-[1.05] tracking-tight text-[#8f0808] sm:text-6xl">
+            <h2 className="text-5xl font-black leading-[1.05] tracking-tight text-[#0F8FE3] sm:text-6xl">
               Global Reach.
               <br />
               <span className="text-[#a87920]">Local Insights.</span>
             </h2>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
-              HARWINN supports research across continents, countries,
+              Veyron supports research across continents, countries,
               cultures, and consumer groups with a blend of global capability
               and local expertise.
             </p>
 
             <a
               href="#contact"
-              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#8f0808] px-7 py-4 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#700606]"
+              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#0F8FE3] px-7 py-4 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#700606]"
             >
               Explore Global Coverage
               <span className="text-lg">→</span>
@@ -174,7 +174,7 @@ function GlobalCoverage() {
 
                 <a
                   href="#contact"
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#8f0808] transition group-hover:text-[#a87920]"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#0F8FE3] transition group-hover:text-[#a87920]"
                 >
                   View Details
                   <span>→</span>

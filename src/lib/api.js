@@ -89,7 +89,7 @@ export function validatedTrackingPath(pid, status, params, paramMap) {
 }
 export function readSession() {
   try {
-    const value = JSON.parse(sessionStorage.getItem("harwinn-session"));
+    const value = JSON.parse(sessionStorage.getItem("Veyron-session"));
     if (
       typeof value?.token === "string" &&
       /^[A-Za-z0-9_-]{43}$/.test(value.token) &&
@@ -97,7 +97,7 @@ export function readSession() {
       new Date(value.expiresAt).getTime() > Date.now()
     )
       return value;
-    sessionStorage.removeItem("harwinn-session");
+    sessionStorage.removeItem("Veyron-session");
   } catch {
     /* Storage can be unavailable or malformed. */
   }
@@ -106,8 +106,8 @@ export function readSession() {
 export function saveSession(session) {
   try {
     if (session)
-      sessionStorage.setItem("harwinn-session", JSON.stringify(session));
-    else sessionStorage.removeItem("harwinn-session");
+      sessionStorage.setItem("Veyron-session", JSON.stringify(session));
+    else sessionStorage.removeItem("Veyron-session");
   } catch {
     /* In-memory authentication remains available. */
   }

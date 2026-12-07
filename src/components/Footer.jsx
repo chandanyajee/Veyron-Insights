@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <footer className="bg-[#650606] text-white">
+    <footer className="bg-[#0F293D] text-white">
 
       <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10">
 
@@ -8,7 +8,7 @@ function Footer() {
 
           <div>
             <h2 className="text-3xl font-black tracking-[0.12em]">
-              HARWINN
+              Veyron
             </h2>
 
 
@@ -21,7 +21,7 @@ function Footer() {
             </p>
 
             <p className="mt-4 text-sm font-semibold text-white/80">
-              Harness Insights. Win Decisions.
+              Veyron Insights. Win Decisions.
             </p>
           </div>
 
@@ -31,7 +31,7 @@ function Footer() {
             </h3>
 
             <div className="mt-5 flex flex-col gap-3 text-sm text-white/60">
-              <a href="#home" className="hover:text-white">
+              <a href="/" className="hover:text-white">
                 Home
               </a>
 
@@ -62,10 +62,10 @@ function Footer() {
               <p>36, Phase I, Dundahera Village, Sector 20, Gurugram, Haryana – 122016</p>
 
               <a
-                href="mailto:admin@harwinninsights.com"
+                href="mailto:admin@Veyroninsights.com"
                 className="mt-2 block hover:text-white"
               >
-                admin@harwinninsights.com
+                admin@Veyroninsights.com
               </a>
             </div>
           </div>
@@ -74,7 +74,7 @@ function Footer() {
 
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-7 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} HARWINN INSIGHTS. All rights reserved.
+            © {new Date().getFullYear()} Veyron INSIGHTS. All rights reserved.
           </p>
 
           <p>

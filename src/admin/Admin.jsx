@@ -5,7 +5,7 @@ import { readSession, saveSession, request } from "../lib/api.js";
 import Records from "./Records.jsx";
 import Projects from "./Projects.jsx";
 import Dashboard from "./Dashboard.jsx";
-import logo from "../assets/harwinn-logo-fav.jpeg";
+import logo from "../assets/Veyron-logo-fav.jpeg";
 import "./admin.css";
 function Login({ onLogin }) {
   const [error, setError] = useState(null),
@@ -35,7 +35,7 @@ function Login({ onLogin }) {
     <div className="hi-app hi-center">
       <section className="hi-panel hi-login">
         <a href="/">
-          <img className="hi-logo" src={logo} alt="HARWINN INSIGHTS" />
+          <img className="hi-logo" src={logo} alt="Veyron INSIGHTS" />
         </a>
         <p className="hi-eyebrow">ADMIN WORKSPACE</p>
         <h1>Welcome back</h1>
@@ -97,7 +97,7 @@ export default function Admin({ path }) {
     [session, expire],
   );
   useEffect(() => {
-    document.title = "Admin workspace | HARWINN INSIGHTS";
+    document.title = "Admin workspace | Veyron INSIGHTS";
     if (!session) return;
     let active = true;
     const controller = new AbortController();
@@ -185,7 +185,7 @@ export default function Admin({ path }) {
     <div className="hi-app hi-workspace">
       <aside className="hi-sidebar">
         <a href="/">
-          <img className="hi-logo" src={logo} alt="HARWINN INSIGHTS" />
+          <img className="hi-logo" src={logo} alt="Veyron INSIGHTS" />
         </a>
         <p className="hi-eyebrow">ADMIN WORKSPACE</p>
         <nav aria-label="Admin navigation">
@@ -217,7 +217,7 @@ export default function Admin({ path }) {
       </aside>
       <main className="hi-main">
         <header className="hi-topbar">
-          <span>HARWINN INSIGHTS / {section === "projects" ? "Admin" : section}</span>
+          <span>Veyron INSIGHTS / {section === "projects" ? "Admin" : section}</span>
           <span className="hi-live">● Admin session</span>
         </header>
         <ErrorMessage error={error} />

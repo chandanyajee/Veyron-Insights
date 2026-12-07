@@ -2,9 +2,9 @@ import { useState } from "react";
 
 const faqs = [
   {
-    question: "What does HARWINN INSIGHTS do?",
+    question: "What does Veyron INSIGHTS do?",
     answer:
-      "HARWINN INSIGHTS provides market research fieldwork, participant recruitment, qualitative and quantitative research support, and consulting solutions for brands, agencies and insight teams.",
+      "Veyron INSIGHTS provides market research fieldwork, participant recruitment, qualitative and quantitative research support, and consulting solutions for brands, agencies and insight teams.",
   },
   {
     question: "What types of research projects do you support?",

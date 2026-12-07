@@ -143,7 +143,7 @@ it('company pagination retains server company filter and resets page on size cha
 });
 
 it('router supports direct company links, Projects sidebar state, breadcrumbs and browser back',async()=>{
-  sessionStorage.setItem('harwinn-session',JSON.stringify({token:'s'.repeat(43),expiresAt:new Date(Date.now()+600000).toISOString(),admin:{email:'synthetic@example.test'}}));
+  sessionStorage.setItem('Veyron-session',JSON.stringify({token:'s'.repeat(43),expiresAt:new Date(Date.now()+600000).toISOString(),admin:{email:'synthetic@example.test'}}));
   const api=mockApi();
   vi.stubGlobal('fetch',vi.fn(async url=>{
     const parsed=new URL(url,'https://synthetic.invalid');

@@ -51,20 +51,20 @@ function Services() {
               What We Do
             </p>
 
-            <h2 className="mt-4 text-4xl font-black tracking-tight text-[#8f0808] sm:text-5xl">
+            <h2 className="mt-4 text-4xl font-black tracking-tight text-[#0F8FE3] sm:text-5xl">
               Research Built Around Your Question.
             </h2>
 
             <p className="mt-5 leading-8 text-slate-600">
               From quantitative studies to strategic market intelligence,
-              HARWINN provides research capabilities designed around your
+              Veyron provides research capabilities designed around your
               business objectives.
             </p>
           </div>
 
           <a
             href="#contact"
-            className="w-fit text-sm font-bold text-[#8f0808] hover:text-[#a87920]"
+            className="w-fit text-sm font-bold text-[#0F8FE3] hover:text-[#a87920]"
           >
             Explore All Services →
           </a>
@@ -84,7 +84,7 @@ function Services() {
 
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
 
-              <div className="absolute left-5 top-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-sm font-black text-[#8f0808]">
+              <div className="absolute left-5 top-5 flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-sm font-black text-[#0F8FE3]">
                 {String(index + 1).padStart(2, "0")}
               </div>
 
@@ -102,7 +102,7 @@ function Services() {
                     Explore
                   </span>
 
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#8f0808]">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#0F8FE3]">
                     ↗
                   </span>
                 </div>

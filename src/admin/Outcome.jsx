@@ -1,6 +1,6 @@
 ﻿import { useEffect, useRef, useState } from "react";
 import { request, validatedTrackingPath } from "../lib/api.js";
-import logo from "../assets/harwinn-logo-fav.jpeg";
+import logo from "../assets/Veyron-logo-fav.jpeg";
 import "./admin.css";
 const content = {
   COMPLETE: {
@@ -34,7 +34,7 @@ export default function Outcome({ pid, status, search = "" }) {
   const [attempt, setAttempt] = useState(0);
   const pending = useRef(null);
   useEffect(() => {
-    document.title = `${content[status].title} | HARWINN INSIGHTS`;
+    document.title = `${content[status].title} | Veyron INSIGHTS`;
     if (!pid) return;
     let active = true;
     // Share the request across StrictMode's effect replay. Retries keep the original transaction ID.
@@ -62,7 +62,7 @@ export default function Outcome({ pid, status, search = "" }) {
       <section className="hi-panel">
         {!pid && <p className="hi-eyebrow">Outcome preview · no response recorded</p>}
         <a href="/">
-          <img className="hi-logo" src={logo} alt="HARWINN INSIGHTS" />
+          <img className="hi-logo" src={logo} alt="Veyron INSIGHTS" />
         </a>
         <div className={`hi-outcome-icon hi-status-${status}`}>
           {text.symbol}
@@ -112,7 +112,7 @@ export default function Outcome({ pid, status, search = "" }) {
           </>
         )}
         <a className="hi-link" href="/">
-          Visit HARWINN INSIGHTS
+          Visit Veyron INSIGHTS
         </a>
         <p className="hi-muted">
           You may close this window{" "}

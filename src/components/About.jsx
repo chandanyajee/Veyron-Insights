@@ -9,11 +9,11 @@ function About() {
           {/* LEFT CONTENT */}
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-[#a87920]">
-              About Harwinn
+              About Veyron
             </p>
             
 
-            <h2 className="mt-7 max-w-3xl text-5xl font-black leading-[1.08] tracking-tight text-[#8f0808] sm:text-6xl">
+            <h2 className="mt-7 max-w-3xl text-5xl font-black leading-[1.08] tracking-tight text-[#0F8FE3] sm:text-6xl">
               Research Without
               <br />
               Borders.
@@ -25,7 +25,7 @@ function About() {
 
             <div className="mt-8 max-w-3xl space-y-5 text-[17px] leading-8 text-slate-600">
               <p>
-                HARWINN is a global market research and consumer intelligence
+                Veyron is a global market research and consumer intelligence
                 company helping organizations make smarter, more confident
                 business decisions.
               </p>
@@ -41,13 +41,13 @@ function About() {
                 Whether you need to understand your customers, evaluate a new
                 concept, enter a new market, measure your brand, understand
                 competitors, or identify your next growth opportunity —
-                HARWINN builds the research around your question.
+                Veyron builds the research around your question.
               </p>
             </div>
 
             <a
               href="#services"
-              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#8f0808] px-8 py-4 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#700606]"
+              className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#0F8FE3] px-8 py-4 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#700606]"
             >
               Learn More
               <span className="text-lg">→</span>
@@ -55,15 +55,15 @@ function About() {
           </div>
 
           {/* RIGHT IMAGE BOX */}
-          <div className="relative overflow-hidden rounded-[38px] bg-[#8f0808] shadow-2xl">
+          <div className="relative overflow-hidden rounded-[38px] bg-[#0F8FE3] shadow-2xl">
             <img
               src={aboutImage}
-              alt="HARWINN Global Intelligence"
+              alt="Veyron Global Intelligence"
               className="h-[570px] w-full object-cover"
             />
 
             {/* subtle overlay */}
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#8f0808]/20 via-transparent to-transparent" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0F8FE3]/20 via-transparent to-transparent" />
 
             
 

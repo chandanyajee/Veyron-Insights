@@ -51,7 +51,7 @@ function Contact() {
       {/* Background Decoration */}
       <div className="pointer-events-none absolute right-0 top-0 h-[500px] w-[500px] rounded-full bg-[#a87920]/5 blur-3xl" />
 
-      <div className="pointer-events-none absolute bottom-0 left-0 h-[350px] w-[350px] rounded-full bg-[#8f0808]/5 blur-3xl" />
+      <div className="pointer-events-none absolute bottom-0 left-0 h-[350px] w-[350px] rounded-full bg-[#0F8FE3]/5 blur-3xl" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="grid items-start gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
@@ -67,7 +67,7 @@ function Contact() {
               </p>
             </div>
 
-            <h2 className="mt-7 text-5xl font-black leading-[1.05] tracking-tight text-[#8f0808] sm:text-6xl">
+            <h2 className="mt-7 text-5xl font-black leading-[1.05] tracking-tight text-[#0F8FE3] sm:text-6xl">
               Have a research
               <br />
               question?
@@ -86,10 +86,10 @@ function Contact() {
                 </p>
 
                 <a
-                  href="mailto:admin@harwinninsights.com"
-                  className="mt-2 block text-base font-semibold text-slate-700 hover:text-[#8f0808]"
+                  href="mailto:admin@Veyroninsights.com"
+                  className="mt-2 block text-base font-semibold text-slate-700 hover:text-[#0F8FE3]"
                 >
-                  admin@harwinninsights.com
+                  admin@Veyroninsights.com
                 </a>
               </div>
 
@@ -121,7 +121,7 @@ function Contact() {
           <div className="rounded-[32px] border border-[#a87920]/20 bg-white p-7 shadow-[0_20px_70px_rgba(143,8,8,0.10)] sm:p-10">
 
             <div className="mb-8">
-              <p className="text-2xl font-black text-[#8f0808] sm:text-3xl">
+              <p className="text-2xl font-black text-[#0F8FE3] sm:text-3xl">
                 Start Your Next Research Project
               </p>
 
@@ -230,7 +230,7 @@ function Contact() {
               <button
                 type="submit"
                 disabled={sending}
-                className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#8f0808] px-7 py-4 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#700606] hover:shadow-xl disabled:cursor-not-allowed disabled:opacity-70"
+                className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#0F8FE3] px-7 py-4 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#700606] hover:shadow-xl disabled:cursor-not-allowed disabled:opacity-70"
               >
                 {sending ? "SENDING..." : "SEND INQUIRY"}
 
